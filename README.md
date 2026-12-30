@@ -20,6 +20,7 @@ Personal skills for Claude Code, Google Antigravity, Agents, and Codex. Covers p
 | [`designer-cognitive`](skills/designer-cognitive/SKILL.md) | Runs 6-phase cognitive UX audits, JTBD action decomposition, hierarchy taxonomies, and redesign grilling | UI redesigns, feature integrations, UX audits |
 | [`defensive-bug-fixing`](skills/defensive-bug-fixing/SKILL.md) | 6-phase defect remediation workflow (SPEC-ENG-BUG-0042) with Rollbar parsing, 5-Whys RCA, and regression tests | Bug fixing, Rollbar error JSONs, stack traces |
 | [`ux-reverse-engineering`](skills/ux-reverse-engineering/SKILL.md) | Reverse-engineers descriptive dual-lens UX specifications (user experience + code mechanics) from existing components and screenshots | *"document this feature"*, reverse-engineering UI components |
+| [`ux-polish-loop`](skills/ux-polish-loop/SKILL.md) | Runs an autonomous multi-agent UI/UX refinement loop (seeded screenshots → blind 0–10 scoring → `ux-reverse-engineering` → context-isolated `designer-cognitive` → implementation → blind re-scoring until ≥ 8.0) | *"refine screens"*, *"polish UI/UX overnight"*, iterative web/email/mobile UX loops |
 
 ---
 
@@ -74,6 +75,11 @@ engineering_of_thinking_skills/
     │   └── SKILL.md
     ├── tune-against-eval/
     │   └── SKILL.md
+    ├── ux-polish-loop/
+    │   ├── SKILL.md
+    │   └── references/
+    │       ├── rubric.md
+    │       └── subagent-prompts.md
     └── ux-reverse-engineering/
         ├── SKILL.md
         └── doc.md
